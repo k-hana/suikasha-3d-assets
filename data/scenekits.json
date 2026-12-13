@@ -1,0 +1,2935 @@
+{
+ "format": "pose-doll-scenekits",
+ "version": 1,
+ "items": [
+  {
+   "id": "kit-t01",
+   "name": "酒場：カウンターで店主から杯を受け取る（プラハ）",
+   "folder": "1630年代プラハ/シーン/酒場",
+   "note": "奥の店主がカウンター越しに右手で杯を差し出し、手前の客が受け取る。左の長卓の奥の長いすで、別の客が杯を持って座る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "カウンターで店主から杯を受け取る",
+    "base": {
+     "set": "酒場の店内",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0.65, -2.51, -90],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "物を手渡す（片手）",
+      "figures": [
+       {
+        "name": "店主",
+        "x": -0.5599999999999999
+       },
+       {
+        "name": "客",
+        "x": 0.5599999999999999
+       }
+      ]
+     }
+    },
+    {
+     "at": [-2.9, 0.5, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "pose": "座る",
+        "name": "飲む客",
+        "handR": "杯を持つ",
+        "adjust": [
+         {
+          "joint": "rShoulder",
+          "x": -35,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rElbow",
+          "x": -65,
+          "y": 0,
+          "z": 0
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [3.6, 1.5, -1],
+    "target": [-0.4, 1.05, -2.6],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t02",
+   "name": "酒場：卓のそばで 3 人が乾杯する（プラハ）",
+   "folder": "1630年代プラハ/シーン/酒場",
+   "note": "右の長卓のそばで 3 人が輪になって杯を合わせる（手前の 1 人はカメラに背を向ける）。カウンターの奥で店主が腕を組み、左の長卓で酔った客が頭を抱える",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "卓のそばで 3 人が乾杯する",
+    "base": {
+     "set": "酒場の店内",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [1.6, -0.8, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "乾杯",
+      "figures": []
+     }
+    },
+    {
+     "at": [0.65, -3.07, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "店主",
+        "pose": "腕を組む"
+       }
+      ]
+     }
+    },
+    {
+     "at": [-2.3, 0.5, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "pose": "座る",
+        "name": "酔った客",
+        "poses": [
+         "頭を抱える"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-0.6, 1.5, 3.8],
+    "target": [1.2, 1.1, -1.4],
+    "fov": 56
+   }
+  },
+  {
+   "id": "kit-t03",
+   "name": "酒場：縁台で並んで酒を飲む（江戸）",
+   "folder": "江戸・日本橋/シーン/酒場",
+   "note": "左の縁台に 2 人が並んで座る（左の人は右手を口元へ・右の人は両手で器を持つ）。奥の量り売りの台の向こうで主人が腕を組む",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "縁台で並んで酒を飲む",
+    "base": {
+     "set": "居酒屋の店内",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [-1.9, 0.7, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "並んで座って食べる",
+      "figures": [
+       {
+        "handR": "杯を持つ"
+       },
+       {}
+      ]
+     }
+    },
+    {
+     "at": [0.5, -3.3, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "主人",
+        "pose": "腕を組む"
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [0.6, 1.2, 3],
+    "target": [-1.6, 0.8, 0.2],
+    "fov": 58
+   }
+  },
+  {
+   "id": "kit-t04",
+   "name": "酒場：量り売りの台で酒を買う（江戸）",
+   "folder": "江戸・日本橋/シーン/酒場",
+   "note": "奥の主人が量り売りの台越しに右手で枡を差し出し、手前の客が受け取る。右の縁台で、酔った客が頭を抱えて座る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "量り売りの台で酒を買う",
+    "base": {
+     "set": "居酒屋の店内",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, -2.7, -90],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "物を手渡す（片手）",
+      "figures": [
+       {
+        "name": "店主",
+        "x": -0.55
+       },
+       {
+        "name": "客",
+        "x": 0.55
+       }
+      ]
+     }
+    },
+    {
+     "at": [1.5, 0.9, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "酔った客",
+        "pose": "座る",
+        "poses": [
+         "頭を抱える"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-2.6, 1.45, 0.6],
+    "target": [0.2, 1, -2.6],
+    "fov": 56
+   }
+  },
+  {
+   "id": "kit-t05",
+   "name": "酒場：カウンターで杯を受け取る（蒸気）",
+   "folder": "スチームパンク/シーン/酒場",
+   "note": "奥の店主が配管のカウンター越しに右手で杯を差し出し、手前の客が受け取る。左の長卓の奥で、杯を持つ客と新聞を読む客が並んで座る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "カウンターで杯を受け取る",
+    "base": {
+     "set": "蒸気の酒場",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0.65, -2.6, -90],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "物を手渡す（片手）",
+      "figures": [
+       {
+        "name": "店主",
+        "x": -0.6000000000000001
+       },
+       {
+        "name": "客",
+        "x": 0.6000000000000001
+       }
+      ]
+     }
+    },
+    {
+     "at": [-2.8, 0.5, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "pose": "座る",
+        "name": "飲む客",
+        "handR": "杯を持つ",
+        "adjust": [
+         {
+          "joint": "rShoulder",
+          "x": -35,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rElbow",
+          "x": -65,
+          "y": 0,
+          "z": 0
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "at": [-2.1, 0.5, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "pose": "座る",
+        "name": "新聞を読む客",
+        "poses": [
+         "両手で本を読む"
+        ],
+        "handL": "手紙や紙を持つ",
+        "handR": "手紙や紙を持つ"
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [3.6, 1.5, -1],
+    "target": [-0.4, 1.05, -2.6],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t06",
+   "name": "酒場：酔った客どうしの口喧嘩（蒸気）",
+   "folder": "スチームパンク/シーン/酒場",
+   "note": "真ん中で 2 人が向かい合って言い争う（左の人が右手を突き出して詰め寄る）。カウンターの奥で店主が腕を組み、右の長卓の客が指さして笑う",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "酔った客どうしの口喧嘩",
+    "base": {
+     "set": "蒸気の酒場",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0.9, -0.8, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "口喧嘩",
+      "figures": []
+     }
+    },
+    {
+     "at": [-0.65, -3.2, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "店主",
+        "pose": "腕を組む"
+       }
+      ]
+     }
+    },
+    {
+     "at": [2.9, 0.8, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "pose": "座る",
+        "name": "笑う客",
+        "poses": [
+         "指さして笑う"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-1.2, 1.45, 3.6],
+    "target": [1, 1, -1.2],
+    "fov": 56
+   }
+  },
+  {
+   "id": "kit-t07",
+   "name": "宿屋：寝台で休む旅人と、荷を持った連れ（プラハ）",
+   "folder": "1630年代プラハ/シーン/宿屋",
+   "note": "旅人が寝台で枕にもたれて上体を起こす（頭は左）。右の手前で、連れが手荷物を持って旅人の方を向く",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "寝台で休む旅人と、荷を持った連れ",
+    "base": {
+     "set": "宿屋の客室",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "旅人",
+        "pose": "寝台で上体を起こす（枕にもたれる）",
+        "x": -1.17,
+        "z": -1.5,
+        "yaw": 90,
+        "y": 0.78
+       },
+       {
+        "name": "連れ",
+        "pose": "手荷物を持つ",
+        "x": 0.9,
+        "z": -0.3,
+        "yaw": -130
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [1.6, 1.45, 1.9],
+    "target": [-0.6, 0.9, -1.4],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t08",
+   "name": "宿屋：机で手紙を書く旅人と、燭台を持った主人（プラハ）",
+   "folder": "1630年代プラハ/シーン/宿屋",
+   "note": "旅人がいすに座り、右を向いて机でペンを走らせる。寝台の前から、宿の主人が燭台を掲げて近づく",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "机で手紙を書く旅人と、燭台を持った主人",
+    "base": {
+     "set": "宿屋の客室",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "旅人",
+        "pose": "座る",
+        "poses": [
+         "ノートに書く"
+        ],
+        "handR": "ペン・絵筆を持つ",
+        "x": 0.55,
+        "z": 1,
+        "yaw": 90
+       },
+       {
+        "name": "主人",
+        "pose": "燭台を掲げて歩く",
+        "x": -0.6,
+        "z": -0.5,
+        "yaw": 37
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-2.2, 1.5, 2.3],
+    "target": [0.2, 0.9, 0],
+    "fov": 64
+   }
+  },
+  {
+   "id": "kit-t09",
+   "name": "宿屋：布団で休む旅人と、膳を運ぶ女中（江戸）",
+   "folder": "江戸・日本橋/シーン/宿屋",
+   "note": "旅人が布団にあお向けに寝る（頭は左）。右で女中が正座し、両手で膳を支えて旅人の方を向く",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "布団で休む旅人と、膳を運ぶ女中",
+    "base": {
+     "set": "旅籠の客間",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "旅人",
+        "pose": "寝台に寝る（手を胸に）",
+        "x": -0.35,
+        "z": -1.3,
+        "yaw": 90,
+        "y": 0.26
+       },
+       {
+        "name": "女中",
+        "character": "細身の女性",
+        "pose": "立つ",
+        "poses": [
+         "正座"
+        ],
+        "handL": "椀や盆を下から支える",
+        "handR": "椀や盆を下から支える",
+        "adjust": [
+         {
+          "joint": "lShoulder",
+          "x": -40,
+          "y": 0,
+          "z": 8
+         },
+         {
+          "joint": "rShoulder",
+          "x": -40,
+          "y": 0,
+          "z": -8
+         },
+         {
+          "joint": "lElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         }
+        ],
+        "x": 0.9,
+        "z": -0.2,
+        "yaw": -120
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [1.6, 1.2, 1.9],
+    "target": [-0.3, 0.4, -1.1],
+    "fov": 62
+   }
+  },
+  {
+   "id": "kit-t10",
+   "name": "宿屋：膳をはさんで正座して話す（江戸）",
+   "folder": "江戸・日本橋/シーン/宿屋",
+   "note": "膳をはさんで 2 人が正座で向かい合う。左の人はあごに手を当てて考え、右の人は腕を組む",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "膳をはさんで正座して話す",
+    "base": {
+     "set": "旅籠の客間",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "客",
+        "pose": "立つ",
+        "poses": [
+         "正座",
+         "考える（あごに手）"
+        ],
+        "x": -0.1,
+        "z": 0.9,
+        "yaw": 90
+       },
+       {
+        "name": "連れ",
+        "pose": "立つ",
+        "poses": [
+         "正座",
+         "腕を組む"
+        ],
+        "x": 1.1,
+        "z": 0.9,
+        "yaw": -90
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [1.4, 1.15, 2.4],
+    "target": [0.4, 0.5, 0.5],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t11",
+   "name": "宿屋：寝台で上体を起こす客と、頭を下げるボーイ（蒸気）",
+   "folder": "スチームパンク/シーン/宿屋",
+   "note": "客が鉄パイプの寝台で枕にもたれて上体を起こす（頭は左）。右の手前で、ボーイが胸に手を当てて頭を下げる",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "寝台で上体を起こす客と、頭を下げるボーイ",
+    "base": {
+     "set": "ホテルの客室",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "客",
+        "pose": "寝台で上体を起こす（枕にもたれる）",
+        "x": -1.17,
+        "z": -1.5,
+        "yaw": 90,
+        "y": 0.64
+       },
+       {
+        "name": "ボーイ",
+        "pose": "胸に手を当てて頭を下げる",
+        "x": 0.8,
+        "z": -0.6,
+        "yaw": -120
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [1.7, 1.45, 1.9],
+    "target": [-0.6, 0.8, -1.3],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t12",
+   "name": "宿屋：机で手紙を読む客と、戸口からのぞく人（蒸気）",
+   "folder": "スチームパンク/シーン/宿屋",
+   "note": "客が腰掛けに座り、右を向いて両手で手紙を読む。左の奥の隅の陰から、誰かが顔だけ出してのぞく",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "机で手紙を読む客と、戸口からのぞく人",
+    "base": {
+     "set": "ホテルの客室",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "客",
+        "pose": "座る",
+        "poses": [
+         "両手で本を読む"
+        ],
+        "handL": "手紙や紙を持つ",
+        "handR": "手紙や紙を持つ",
+        "x": 0.55,
+        "z": 1,
+        "yaw": 90
+       },
+       {
+        "name": "のぞく人",
+        "pose": "柱の陰から顔だけ出してのぞく",
+        "x": -1.6,
+        "z": -1.9,
+        "yaw": 37
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [2.1, 1.5, 2.2],
+    "target": [-0.4, 0.9, -0.4],
+    "fov": 64
+   }
+  },
+  {
+   "id": "kit-t13",
+   "name": "飯屋：長卓で向かい合って食べる（プラハ）",
+   "folder": "1630年代プラハ/シーン/飯屋",
+   "note": "左の長卓の長いすに 2 人が向かい合って座る（手前の人は匙を持ち、奥の人は右手を口元へ）。右の奥で給仕が両手で盆を支える",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "長卓で向かい合って食べる",
+    "base": {
+     "set": "飯屋の店内",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [-2.4, 0.5, 90],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "向かい合って座る（食卓）",
+      "figures": [
+       {
+        "x": -0.8,
+        "handR": "細いものを握る"
+       },
+       {
+        "x": 0.8
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "給仕",
+        "pose": "立つ",
+        "handL": "椀や盆を下から支える",
+        "handR": "椀や盆を下から支える",
+        "adjust": [
+         {
+          "joint": "lShoulder",
+          "x": -40,
+          "y": 0,
+          "z": 8
+         },
+         {
+          "joint": "rShoulder",
+          "x": -40,
+          "y": 0,
+          "z": -8
+         },
+         {
+          "joint": "lElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         }
+        ],
+        "x": -0.9,
+        "z": -0.9,
+        "yaw": -30
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-0.6, 1.4, 3.6],
+    "target": [-2.4, 0.75, 0.3],
+    "fov": 55
+   }
+  },
+  {
+   "id": "kit-t14",
+   "name": "飯屋：手を挙げて給仕を呼ぶ客（プラハ）",
+   "folder": "1630年代プラハ/シーン/飯屋",
+   "note": "右の長卓の奥で、客が右手を挙げて給仕を呼び、隣の客は杯を持つ。給仕が盆を持って歩いてくる。カウンターの奥で店主が腕を組む",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "手を挙げて給仕を呼ぶ客",
+    "base": {
+     "set": "飯屋の店内",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "呼ぶ客",
+        "pose": "座る",
+        "poses": [
+         "手を振る"
+        ],
+        "x": 3.3,
+        "z": 0.7
+       },
+       {
+        "name": "飲む客",
+        "pose": "座る",
+        "handR": "杯を持つ",
+        "adjust": [
+         {
+          "joint": "rShoulder",
+          "x": -35,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rElbow",
+          "x": -65,
+          "y": 0,
+          "z": 0
+         }
+        ],
+        "x": 2.6,
+        "z": 0.7
+       },
+       {
+        "name": "給仕",
+        "pose": "歩く",
+        "handL": "椀や盆を下から支える",
+        "handR": "椀や盆を下から支える",
+        "adjust": [
+         {
+          "joint": "lShoulder",
+          "x": -40,
+          "y": 0,
+          "z": 8
+         },
+         {
+          "joint": "rShoulder",
+          "x": -40,
+          "y": 0,
+          "z": -8
+         },
+         {
+          "joint": "lElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         }
+        ],
+        "x": 1.2,
+        "z": 0,
+        "yaw": 60
+       },
+       {
+        "name": "店主",
+        "pose": "腕を組む",
+        "x": 0.65,
+        "z": -3.87
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [0.4, 1.45, 4.4],
+    "target": [2.4, 0.9, 0.2],
+    "fov": 56
+   }
+  },
+  {
+   "id": "kit-t15",
+   "name": "飯屋：飯台で向かい合って食べる（江戸）",
+   "folder": "江戸・日本橋/シーン/飯屋",
+   "note": "左の飯台の床几に 2 人が向かい合って座る（手前の人は箸を持ち、奥の人は右手を口元へ）。右の奥の流しで主人が菜を刻む",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "飯台で向かい合って食べる",
+    "base": {
+     "set": "一膳飯屋の店内",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [-1.7, 0.6, 90],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "向かい合って座る（食卓）",
+      "figures": [
+       {
+        "x": -0.72
+       },
+       {
+        "x": 0.72
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "主人",
+        "pose": "立つ",
+        "poses": [
+         "野菜をナイフで切る"
+        ],
+        "x": 1.6,
+        "z": -2.5,
+        "yaw": 180
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [0.6, 1.3, 3],
+    "target": [-1.5, 0.7, 0],
+    "fov": 58
+   }
+  },
+  {
+   "id": "kit-t16",
+   "name": "飯屋：飯をかき込む客と、給仕の娘（江戸）",
+   "folder": "江戸・日本橋/シーン/飯屋",
+   "note": "右の飯台の奥の床几に 2 人が並んで座って食べる（左の人は右手を口元へ・右の人は両手で椀を持つ）。飯台の左の端で、娘が両手で盆を支える",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "飯をかき込む客と、給仕の娘",
+    "base": {
+     "set": "一膳飯屋の店内",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [1.9, 0.18, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "並んで座って食べる",
+      "figures": [
+       {
+        "handR": "箸を持つ"
+       },
+       {}
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "娘",
+        "character": "細身の女性",
+        "pose": "立つ",
+        "handL": "椀や盆を下から支える",
+        "handR": "椀や盆を下から支える",
+        "adjust": [
+         {
+          "joint": "lShoulder",
+          "x": -40,
+          "y": 0,
+          "z": 8
+         },
+         {
+          "joint": "rShoulder",
+          "x": -40,
+          "y": 0,
+          "z": -8
+         },
+         {
+          "joint": "lElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         }
+        ],
+        "x": 0.25,
+        "z": 0.6,
+        "yaw": 90
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [0.4, 1.45, 3.4],
+    "target": [1.2, 0.75, 0.4],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t17",
+   "name": "飯屋：長卓で向かい合って食べる（蒸気）",
+   "folder": "スチームパンク/シーン/飯屋",
+   "note": "左の長卓の長いすに 2 人の工員が向かい合って座る（手前の人は匙を持ち、奥の人は右手を口元へ）。奥の調理台で料理人が刻む",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "長卓で向かい合って食べる",
+    "base": {
+     "set": "工場の食堂",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [-2.4, 0.8, 90],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "向かい合って座る（食卓）",
+      "figures": [
+       {
+        "x": -0.8,
+        "handR": "細いものを握る"
+       },
+       {
+        "x": 0.8
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "料理人",
+        "pose": "立つ",
+        "poses": [
+         "野菜をナイフで切る"
+        ],
+        "x": -2,
+        "z": -3.3,
+        "yaw": 180
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-0.4, 1.4, 3.8],
+    "target": [-2.4, 0.75, 0.4],
+    "fov": 55
+   }
+  },
+  {
+   "id": "kit-t18",
+   "name": "飯屋：パンを分け合う工員（蒸気）",
+   "folder": "スチームパンク/シーン/飯屋",
+   "note": "右の長卓の長いすに 2 人が向かい合って座り、手前の人が両手でパンを割って差し出し、奥の人が右手で受ける。左から、盆を持った工員が歩いてくる",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "パンを分け合う工員",
+    "base": {
+     "set": "工場の食堂",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [3.4, 1, 90],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "パンを分け合う（座って）",
+      "figures": [
+       {
+        "x": -0.8
+       },
+       {
+        "x": 0.8
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "盆を持つ工員",
+        "pose": "歩く",
+        "handL": "椀や盆を下から支える",
+        "handR": "椀や盆を下から支える",
+        "adjust": [
+         {
+          "joint": "lShoulder",
+          "x": -40,
+          "y": 0,
+          "z": 8
+         },
+         {
+          "joint": "rShoulder",
+          "x": -40,
+          "y": 0,
+          "z": -8
+         },
+         {
+          "joint": "lElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         }
+        ],
+        "x": 0.8,
+        "z": -0.4,
+        "yaw": 70
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [0.8, 1.45, 4.2],
+    "target": [3, 0.8, 0.6],
+    "fov": 55
+   }
+  },
+  {
+   "id": "kit-t19",
+   "name": "病院：枕元で病人の手を握る（プラハ）",
+   "folder": "1630年代プラハ/シーン/病院",
+   "note": "施療院の寝台に病人があお向けに寝る（頭は左）。寝台の奥で腰掛けに座った人が、病人の左手を両手で握る。寝台の右で医者があごに手を当てて考える",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "枕元で病人の手を握る",
+    "base": {
+     "set": "施療院の病室",
+     "seed": 1
+    },
+    "items": [
+     {
+      "part": "三本脚の腰掛け",
+      "x": -0.21,
+      "z": -3.35,
+      "yaw": 0,
+      "scale": [1, 0.83, 1]
+     }
+    ]
+   },
+   "people": [
+    {
+     "at": [-0.06, -2.6, 180],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "枕元で手を握る（看病）",
+      "figures": [
+       {
+        "name": "病人"
+       },
+       {
+        "name": "看病する人"
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "医者",
+        "pose": "立つ",
+        "poses": [
+         "考える（あごに手）"
+        ],
+        "x": 1.1,
+        "z": -1.5,
+        "yaw": -120
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [1.6, 1.5, 1.8],
+    "target": [-0.2, 0.7, -2.6],
+    "fov": 58
+   }
+  },
+  {
+   "id": "kit-t20",
+   "name": "病院：額に手を当てて熱をみる（プラハ）",
+   "folder": "1630年代プラハ/シーン/病院",
+   "note": "左の寝台に病人があお向けに寝る（頭は左）。寝台の奥で、診る人がかがんで右手を病人の額に当てる。寝台の右の手前で修道女が祈る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "額に手を当てて熱をみる",
+    "base": {
+     "set": "施療院の病室",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [-3.06, -2.68, 180],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "額に手を当てる（看病）",
+      "figures": [
+       {
+        "name": "病人"
+       },
+       {
+        "name": "診る人",
+        "z": 0.58,
+        "adjust": [
+         {
+          "joint": "chest",
+          "x": 12,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rShoulder",
+          "x": -15,
+          "y": 0,
+          "z": 0
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "修道女",
+        "character": "細身の女性",
+        "pose": "立つ",
+        "poses": [
+         "お祈りする"
+        ],
+        "x": -1.8,
+        "z": -1,
+        "yaw": -60
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-1.4, 1.5, 1.6],
+    "target": [-3, 0.7, -2.6],
+    "fov": 56
+   }
+  },
+  {
+   "id": "kit-t21",
+   "name": "病院：起こして薬湯を飲ませる（江戸）",
+   "folder": "江戸・日本橋/シーン/病院",
+   "note": "養生所の布団で病人が脚を伸ばして座る。布団の奥で看病する人が片膝をつき、左手で背中を支えて右手の椀を口へ運ぶ。右の手前で医者が文机に向かって書き物をする",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "起こして薬湯を飲ませる",
+    "base": {
+     "set": "養生所の病室",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [-0.15, -1.6, 90],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "起こして飲ませる（看病）",
+      "figures": [
+       {
+        "name": "病人",
+        "y": 0.1
+       },
+       {
+        "name": "看病する人",
+        "y": 0.1,
+        "handR": "椀や盆を下から支える"
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "医者",
+        "pose": "立つ",
+        "poses": [
+         "正座",
+         "ノートに書く"
+        ],
+        "handR": "ペン・絵筆を持つ",
+        "x": 2.9,
+        "z": 0.84
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-0.6, 1.35, 1.4],
+    "target": [0.6, 0.4, -1.5],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t22",
+   "name": "病院：医者が病人の脈をとる（江戸）",
+   "folder": "江戸・日本橋/シーン/病院",
+   "note": "左の布団に病人があお向けに寝る（頭は左）。布団の奥で医者が正座して前へかがみ、右手を病人の手首へ伸ばす。右の手前で弟子が薬研を前に正座する",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "医者が病人の脈をとる",
+    "base": {
+     "set": "養生所の病室",
+     "seed": 1
+    },
+    "items": [
+     {
+      "part": "薬研と薬包",
+      "x": -0.6,
+      "z": 0
+     }
+    ]
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "病人",
+        "pose": "寝台に寝る（手を胸に）",
+        "x": -2.6,
+        "z": -1.6,
+        "yaw": 90,
+        "y": 0.1
+       },
+       {
+        "name": "医者",
+        "pose": "立つ",
+        "poses": [
+         "正座"
+        ],
+        "x": -2.4,
+        "z": -2.45,
+        "adjust": [
+         {
+          "joint": "chest",
+          "x": 22,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "spine",
+          "x": 10,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rShoulder",
+          "x": -65,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rElbow",
+          "x": -15,
+          "y": 0,
+          "z": 0
+         }
+        ]
+       },
+       {
+        "name": "弟子",
+        "pose": "立つ",
+        "poses": [
+         "正座"
+        ],
+        "handL": "椀や盆を下から支える",
+        "handR": "椀や盆を下から支える",
+        "adjust": [
+         {
+          "joint": "lShoulder",
+          "x": -40,
+          "y": 0,
+          "z": 8
+         },
+         {
+          "joint": "rShoulder",
+          "x": -40,
+          "y": 0,
+          "z": -8
+         },
+         {
+          "joint": "lElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rElbow",
+          "x": -55,
+          "y": 0,
+          "z": 0
+         }
+        ],
+        "x": -0.6,
+        "z": -0.55
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-0.6, 1.3, 2.2],
+    "target": [-1.8, 0.3, -1.2],
+    "fov": 62
+   }
+  },
+  {
+   "id": "kit-t23",
+   "name": "病院：枕元で病人の手を握る（蒸気）",
+   "folder": "スチームパンク/シーン/病院",
+   "note": "診療所の寝台に病人があお向けに寝る（頭は左）。寝台の奥で腰掛けに座った人が、病人の左手を両手で握る。右で医者があごに手を当てて考える",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "枕元で病人の手を握る",
+    "base": {
+     "set": "蒸気の診療所",
+     "seed": 1
+    },
+    "items": [
+     {
+      "part": "鉄の腰掛け",
+      "x": 0.59,
+      "z": -2.85,
+      "yaw": 0,
+      "scale": [1, 0.848, 1]
+     }
+    ]
+   },
+   "people": [
+    {
+     "at": [0.74, -2.1, 180],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "枕元で手を握る（看病）",
+      "figures": [
+       {
+        "name": "病人"
+       },
+       {
+        "name": "看病する人"
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "医者",
+        "pose": "立つ",
+        "poses": [
+         "考える（あごに手）"
+        ],
+        "x": 2,
+        "z": -1.1,
+        "yaw": -130
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [2.4, 1.5, 1.6],
+    "target": [0.6, 0.7, -2.1],
+    "fov": 58
+   }
+  },
+  {
+   "id": "kit-t24",
+   "name": "病院：額に手を当てて熱をみる（蒸気）",
+   "folder": "スチームパンク/シーン/病院",
+   "note": "左の寝台に病人があお向けに寝る（頭は左）。寝台の奥で、診る人がかがんで右手を病人の額に当てる。寝台の左の手前で助手が布の山を両腕に抱える",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "額に手を当てて熱をみる",
+    "base": {
+     "set": "蒸気の診療所",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [-2.46, -2.18, 180],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "額に手を当てる（看病）",
+      "figures": [
+       {
+        "name": "病人"
+       },
+       {
+        "name": "診る人",
+        "z": 0.58,
+        "adjust": [
+         {
+          "joint": "chest",
+          "x": 12,
+          "y": 0,
+          "z": 0
+         },
+         {
+          "joint": "rShoulder",
+          "x": -15,
+          "y": 0,
+          "z": 0
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "助手",
+        "pose": "荷物を両腕いっぱいに抱える",
+        "x": -3.4,
+        "z": -1.2,
+        "yaw": 60
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-0.8, 1.5, 1.6],
+    "target": [-2.4, 0.7, -2.1],
+    "fov": 56
+   }
+  },
+  {
+   "id": "kit-t25",
+   "name": "大きな水路の橋：石橋の上ですれ違う（プラハ）",
+   "folder": "1630年代プラハ/シーン/大きな水路の橋",
+   "note": "石橋の上を 2 人が話しながら右へ歩く。右の手前で、もう 1 人が欄干から身を乗り出して水面をのぞき込む",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "石橋の上ですれ違う",
+    "base": {
+     "set": "大きな水路と三連の石橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [-2, -10, 90],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "並んで歩きながら会話",
+      "figures": [
+       {
+        "y": 0
+       },
+       {
+        "y": 0
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "のぞく人",
+        "pose": "縁から身を乗り出してのぞき込む",
+        "x": 3,
+        "z": -7.75,
+        "y": 0
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-9.5, 1.7, -3.6],
+    "target": [1, 0.9, -9.8],
+    "fov": 52
+   }
+  },
+  {
+   "id": "kit-t26",
+   "name": "大きな水路の橋：石橋で待つ人と、駆け寄る人（プラハ）",
+   "folder": "1630年代プラハ/シーン/大きな水路の橋",
+   "note": "石橋の手前の欄干のそばで、1 人が腕を組んで水路を眺めて待つ。右から、もう 1 人が手を伸ばして駆け寄る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "石橋で待つ人と、駆け寄る人",
+    "base": {
+     "set": "大きな水路と三連の石橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "待つ人",
+        "character": "細身の女性",
+        "pose": "腕を組む",
+        "x": -5.5,
+        "z": -7.85,
+        "y": 0
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "駆け寄る人",
+        "pose": "手を伸ばして走る",
+        "x": 3.2,
+        "z": -10,
+        "yaw": -90,
+        "y": 0
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-9.5, 1.7, -3.6],
+    "target": [1, 0.9, -9.8],
+    "fov": 52
+   }
+  },
+  {
+   "id": "kit-t27",
+   "name": "小さな水路の橋：小さな石橋で立ち話（プラハ）",
+   "folder": "1630年代プラハ/シーン/小さな水路の橋",
+   "note": "小さな石橋の真ん中で、2 人が向かい合って話す",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "小さな石橋で立ち話",
+    "base": {
+     "set": "小さな水路と石橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, -6, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "会話",
+      "figures": [
+       {
+        "y": 0
+       },
+       {
+        "y": 0
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-3.2, 1.6, -0.5],
+    "target": [0, 0.9, -6],
+    "fov": 50
+   }
+  },
+  {
+   "id": "kit-t28",
+   "name": "小さな水路の橋：小さな石橋のたもとで別れ際に手を握る（プラハ）",
+   "folder": "1630年代プラハ/シーン/小さな水路の橋",
+   "note": "小さな石橋の右のたもとで、歩き去りかけた 1 人が振り向き、もう 1 人と右手どうしを握る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "小さな石橋のたもとで別れ際に手を握る",
+    "base": {
+     "set": "小さな水路と石橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [1.6, -6, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "別れ際に手を握る",
+      "figures": [
+       {
+        "y": 0
+       },
+       {
+        "y": 0
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-3.2, 1.6, -0.5],
+    "target": [0, 0.9, -6],
+    "fov": 50
+   }
+  },
+  {
+   "id": "kit-t29",
+   "name": "大きな水路の橋：反り橋の上ですれ違う（江戸）",
+   "folder": "江戸・日本橋/シーン/大きな水路の橋",
+   "note": "反り橋の上を 2 人が話しながら右へ歩く。右の手前で、もう 1 人が欄干から身を乗り出して水面をのぞき込む",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "反り橋の上ですれ違う",
+    "base": {
+     "set": "大きな掘割と反り橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [-2, -10, 90],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "並んで歩きながら会話",
+      "figures": [
+       {
+        "y": 1.141
+       },
+       {
+        "y": 1.141
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "のぞく人",
+        "pose": "縁から身を乗り出してのぞき込む",
+        "x": 3,
+        "z": -7.75,
+        "y": 1.067
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-9.5, 1.7, -3.6],
+    "target": [1, 1.7, -9.8],
+    "fov": 52
+   }
+  },
+  {
+   "id": "kit-t30",
+   "name": "大きな水路の橋：反り橋で待つ人と、駆け寄る人（江戸）",
+   "folder": "江戸・日本橋/シーン/大きな水路の橋",
+   "note": "反り橋の手前の欄干のそばで、1 人が腕を組んで水路を眺めて待つ。右から、もう 1 人が手を伸ばして駆け寄る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "反り橋で待つ人と、駆け寄る人",
+    "base": {
+     "set": "大きな掘割と反り橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "待つ人",
+        "character": "細身の女性",
+        "pose": "腕を組む",
+        "x": -5.5,
+        "z": -7.85,
+        "y": 0.752
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "駆け寄る人",
+        "pose": "手を伸ばして走る",
+        "x": 3.2,
+        "z": -10,
+        "yaw": -90,
+        "y": 1.048
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-9.5, 1.7, -3.6],
+    "target": [1, 1.7, -9.8],
+    "fov": 52
+   }
+  },
+  {
+   "id": "kit-t31",
+   "name": "小さな水路の橋：板橋で立ち話（江戸）",
+   "folder": "江戸・日本橋/シーン/小さな水路の橋",
+   "note": "板橋の真ん中で、2 人が向かい合って話す",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "板橋で立ち話",
+    "base": {
+     "set": "小さな掘割と板橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, -6, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "会話",
+      "figures": [
+       {
+        "y": 0.15
+       },
+       {
+        "y": 0.15
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-3.2, 1.6, -0.5],
+    "target": [0, 0.9, -6],
+    "fov": 50
+   }
+  },
+  {
+   "id": "kit-t32",
+   "name": "小さな水路の橋：手を引いて板橋を駆け抜ける（江戸）",
+   "folder": "江戸・日本橋/シーン/小さな水路の橋",
+   "note": "板橋の上を 2 人が右へ走る。前の 1 人が後ろの人の右手を引く",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "手を引いて板橋を駆け抜ける",
+    "base": {
+     "set": "小さな掘割と板橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, -6, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "手を引いて走って逃げる",
+      "figures": [
+       {
+        "y": 0.15
+       },
+       {
+        "y": 0.15
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-3.2, 1.6, -0.5],
+    "target": [0, 0.9, -6],
+    "fov": 50
+   }
+  },
+  {
+   "id": "kit-t33",
+   "name": "大きな水路の橋：跳ね橋の上ですれ違う（蒸気）",
+   "folder": "スチームパンク/シーン/大きな水路の橋",
+   "note": "跳ね橋の上を 2 人が話しながら右へ歩く。右の手前で、もう 1 人が鉄の柵から身を乗り出して水面をのぞき込む",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "跳ね橋の上ですれ違う",
+    "base": {
+     "set": "大運河と鉄の跳ね橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [-2, -10, 90],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "並んで歩きながら会話",
+      "figures": [
+       {
+        "y": 0
+       },
+       {
+        "y": 0
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "のぞく人",
+        "pose": "縁から身を乗り出してのぞき込む",
+        "x": 3,
+        "z": -7.75,
+        "y": 0
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-9.5, 1.7, -3.6],
+    "target": [1, 0.9, -9.8],
+    "fov": 52
+   }
+  },
+  {
+   "id": "kit-t34",
+   "name": "大きな水路の橋：跳ね橋で待つ人と、駆け寄る人（蒸気）",
+   "folder": "スチームパンク/シーン/大きな水路の橋",
+   "note": "跳ね橋の手前の鉄の柵のそばで、1 人が腕を組んで水路を眺めて待つ。右から、もう 1 人が手を伸ばして駆け寄る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "跳ね橋で待つ人と、駆け寄る人",
+    "base": {
+     "set": "大運河と鉄の跳ね橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "待つ人",
+        "character": "細身の女性",
+        "pose": "腕を組む",
+        "x": -5.5,
+        "z": -7.85,
+        "y": 0
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "駆け寄る人",
+        "pose": "手を伸ばして走る",
+        "x": 3.2,
+        "z": -10,
+        "yaw": -90,
+        "y": 0
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-9.5, 1.7, -3.6],
+    "target": [1, 0.9, -9.8],
+    "fov": 52
+   }
+  },
+  {
+   "id": "kit-t35",
+   "name": "小さな水路の橋：鉄の歩道橋で立ち話（蒸気）",
+   "folder": "スチームパンク/シーン/小さな水路の橋",
+   "note": "鉄の歩道橋の真ん中で、2 人が向かい合って話す",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "鉄の歩道橋で立ち話",
+    "base": {
+     "set": "小さな運河と鉄の歩道橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, -6, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "会話",
+      "figures": [
+       {
+        "y": 0.15
+       },
+       {
+        "y": 0.15
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-3.2, 2.4, -1],
+    "target": [0, 0.8, -6],
+    "fov": 50
+   }
+  },
+  {
+   "id": "kit-t36",
+   "name": "小さな水路の橋：鉄の歩道橋のたもとで別れ際に手を握る（蒸気）",
+   "folder": "スチームパンク/シーン/小さな水路の橋",
+   "note": "鉄の歩道橋の右のたもとで、歩き去りかけた 1 人が振り向き、もう 1 人と右手どうしを握る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "鉄の歩道橋のたもとで別れ際に手を握る",
+    "base": {
+     "set": "小さな運河と鉄の歩道橋",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [1.6, -6, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "別れ際に手を握る",
+      "figures": [
+       {
+        "y": 0.15
+       },
+       {
+        "y": 0.15
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-3.2, 2.4, -1],
+    "target": [0, 0.8, -6],
+    "fov": 50
+   }
+  },
+  {
+   "id": "kit-t37",
+   "name": "大きな水路の工事：落とし槌で杭を打つ人足と、指図する親方（プラハ）",
+   "folder": "1630年代プラハ/シーン/大きな水路の工事",
+   "note": "水を抜いた水路の底で、2 人の人足が三脚の杭打ちの綱を引く。左の岸の上から親方が指さして指図する",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "落とし槌で杭を打つ人足と、指図する親方",
+    "base": {
+     "set": "大きな水路の石橋の普請",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "人足 1",
+        "character": "がっしり",
+        "pose": "ポールを握る",
+        "handL": "縄を握る",
+        "handR": "縄を握る",
+        "x": -3,
+        "z": 1.4,
+        "yaw": 180,
+        "y": -3.15
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "人足 2",
+        "character": "がっしり",
+        "pose": "ポールを握る",
+        "handL": "縄を握る",
+        "handR": "縄を握る",
+        "x": -1.9,
+        "z": 0.9,
+        "yaw": -130,
+        "y": -3.15
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "親方",
+        "character": "大柄な男性",
+        "pose": "指さす",
+        "x": -9.6,
+        "z": 0.5,
+        "yaw": 90
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [9.4, 3.6, 4.5],
+    "target": [-2.5, -2.2, -0.5],
+    "fov": 58
+   }
+  },
+  {
+   "id": "kit-t38",
+   "name": "大きな水路の工事：石材を二人で運ぶ人足（プラハ）",
+   "folder": "1630年代プラハ/シーン/大きな水路の工事",
+   "note": "水路の底で 2 人の人足が腰を落として石材を両端から持つ。右の岸では、もう 1 人が石材の山から石を持ち上げる",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "石材を二人で運ぶ人足",
+    "base": {
+     "set": "大きな水路の石橋の普請",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [3, -4, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "板や荷を二人で両端から持つ",
+      "figures": [
+       {
+        "name": "人足 1",
+        "character": "がっしり",
+        "y": -3.15
+       },
+       {
+        "name": "人足 2",
+        "character": "がっしり",
+        "y": -3.15
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "人足",
+        "character": "がっしり",
+        "pose": "両手で持ち上げる",
+        "x": 8.4,
+        "z": -3,
+        "yaw": 90
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [9.5, 2, 8],
+    "target": [3, -1.8, -4],
+    "fov": 56
+   }
+  },
+  {
+   "id": "kit-t39",
+   "name": "大きな水路の工事：杭打ち櫓の綱を引く人足と、もっこ担ぎ（江戸）",
+   "folder": "江戸・日本橋/シーン/大きな水路の工事",
+   "note": "水を替えた掘割の底で、2 人の人足が杭打ち櫓の綱を引き、左では 2 人がもっこを担ぐ。左の河岸から親方が指さす",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "杭打ち櫓の綱を引く人足と、もっこ担ぎ",
+    "base": {
+     "set": "大きな掘割の橋の普請",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "人足 1",
+        "character": "がっしり",
+        "pose": "ポールを握る",
+        "handL": "縄を握る",
+        "handR": "縄を握る",
+        "x": 3.2,
+        "z": 1.2,
+        "yaw": 180,
+        "y": -3.15
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "人足 2",
+        "character": "がっしり",
+        "pose": "ポールを握る",
+        "handL": "縄を握る",
+        "handR": "縄を握る",
+        "x": 2.3,
+        "z": 1.8,
+        "yaw": 165,
+        "y": -3.15
+       }
+      ]
+     }
+    },
+    {
+     "at": [-3.2, -3, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "板や荷を二人で両端から持つ",
+      "figures": [
+       {
+        "name": "人足 1",
+        "character": "がっしり",
+        "y": -3.15
+       },
+       {
+        "name": "人足 2",
+        "character": "がっしり",
+        "y": -3.15
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "親方",
+        "character": "大柄な男性",
+        "pose": "指さす",
+        "x": -9.6,
+        "z": 0.5,
+        "yaw": 90
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-8.5, 3.6, 6],
+    "target": [1, -2, -1],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t40",
+   "name": "大きな水路の工事：堰の土嚢を積む人足（江戸）",
+   "folder": "江戸・日本橋/シーン/大きな水路の工事",
+   "note": "手前の土嚢の堰のそばで、人足が土嚢を持ち上げ、もう 1 人が土嚢を背負って運ぶ。右の河岸で親方が腕を組んで見る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "堰の土嚢を積む人足",
+    "base": {
+     "set": "大きな掘割の橋の普請",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "人足 1",
+        "character": "がっしり",
+        "pose": "両手で持ち上げる",
+        "x": -4,
+        "z": 2.6,
+        "yaw": 180,
+        "y": -3.15
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "人足 2",
+        "character": "がっしり",
+        "pose": "歩く",
+        "poses": [
+         "荷物を背負う"
+        ],
+        "x": -1.5,
+        "z": 1.2,
+        "yaw": 180,
+        "y": -3.15
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "親方",
+        "character": "大柄な男性",
+        "pose": "腕を組む",
+        "x": 9.6,
+        "z": 1.5,
+        "yaw": -90
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-9.6, 3.2, 6],
+    "target": [-2.5, -2.4, 1],
+    "fov": 58
+   }
+  },
+  {
+   "id": "kit-t41",
+   "name": "大きな水路の工事：蒸気ポンプの番をする機関士と人足（蒸気）",
+   "folder": "スチームパンク/シーン/大きな水路の工事",
+   "note": "右の岸で機関士が蒸気ポンプのそばに立って考える。水を抜いた運河の底では、人足が矢板を持ち上げる。右の岸の奥から技師が指さす",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "蒸気ポンプの番をする機関士と人足",
+    "base": {
+     "set": "大運河の跳ね橋の工事",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "機関士",
+        "pose": "考える（あごに手）",
+        "x": 8.5,
+        "z": 1.2,
+        "yaw": 120
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "人足",
+        "character": "がっしり",
+        "pose": "両手で持ち上げる",
+        "x": -3,
+        "z": 1,
+        "yaw": 0,
+        "y": -3.15
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "技師",
+        "character": "大柄な男性",
+        "pose": "指さす",
+        "x": 8.8,
+        "z": -3,
+        "yaw": -90
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-9.4, 3.6, 5.5],
+    "target": [3, -1.5, 0],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t42",
+   "name": "大きな水路の工事：矢板を二人で運ぶ人足（蒸気）",
+   "folder": "スチームパンク/シーン/大きな水路の工事",
+   "note": "水を抜いた運河の底で、2 人の人足が腰を落として矢板を両端から持つ。右の奥で、もう 1 人が落ちた鋲を拾う",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "矢板を二人で運ぶ人足",
+    "base": {
+     "set": "大運河の跳ね橋の工事",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [2, -3, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "板や荷を二人で両端から持つ",
+      "figures": [
+       {
+        "name": "人足 1",
+        "character": "がっしり",
+        "y": -3.15
+       },
+       {
+        "name": "人足 2",
+        "character": "がっしり",
+        "y": -3.15
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "人足",
+        "character": "がっしり",
+        "pose": "腰を曲げて落とした物を拾う",
+        "x": 4.5,
+        "z": -5.5,
+        "yaw": -60,
+        "y": -3.15
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [9.5, 2, 8],
+    "target": [3, -1.8, -4],
+    "fov": 56
+   }
+  },
+  {
+   "id": "kit-t43",
+   "name": "小さな水路の工事：水路の底で荷を抱えて運ぶ人足（プラハ）",
+   "folder": "1630年代プラハ/シーン/小さな水路の工事",
+   "note": "水を抜いた小さな水路の底を、人足が荷を両腕に抱えて運ぶ。右の岸では、もう 1 人がかがんで資材を拾う",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "水路の底で荷を抱えて運ぶ人足",
+    "base": {
+     "set": "小さな水路の石橋の普請",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "運ぶ人足",
+        "character": "がっしり",
+        "pose": "荷物を両腕いっぱいに抱える",
+        "x": 0,
+        "z": -3,
+        "y": -1.55
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "拾う人足",
+        "character": "がっしり",
+        "pose": "腰を曲げて落とした物を拾う",
+        "x": 3,
+        "z": -0.8,
+        "yaw": 180
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-3.5, 1.8, 5],
+    "target": [1.3, -0.6, -4],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t44",
+   "name": "小さな水路の工事：架けかけの石橋の下で資材を据える（プラハ）",
+   "folder": "1630年代プラハ/シーン/小さな水路の工事",
+   "note": "架けかけの石橋の手前で、2 人の人足が水路の底に腰を落として資材を両端から持つ。左の岸で親方が腕を組んで見る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "1630年代プラハ",
+    "name": "架けかけの石橋の下で資材を据える",
+    "base": {
+     "set": "小さな水路の石橋の普請",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, -5.5, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "板や荷を二人で両端から持つ",
+      "figures": [
+       {
+        "name": "人足 1",
+        "character": "がっしり",
+        "x": -0.6,
+        "y": -1.55
+       },
+       {
+        "name": "人足 2",
+        "character": "がっしり",
+        "x": 0.6,
+        "y": -1.55
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "親方",
+        "character": "大柄な男性",
+        "pose": "腕を組む",
+        "x": -3.2,
+        "z": -5,
+        "yaw": 90
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [3.4, 1.8, 1.5],
+    "target": [-0.7, -0.8, -6],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t45",
+   "name": "小さな水路の工事：水路の底で荷を抱えて運ぶ人足（江戸）",
+   "folder": "江戸・日本橋/シーン/小さな水路の工事",
+   "note": "水を抜いた小さな水路の底を、人足が荷を両腕に抱えて運ぶ。右の岸では、もう 1 人がかがんで資材を拾う",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "水路の底で荷を抱えて運ぶ人足",
+    "base": {
+     "set": "小さな掘割の橋の普請",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "運ぶ人足",
+        "character": "がっしり",
+        "pose": "荷物を両腕いっぱいに抱える",
+        "x": 0,
+        "z": -3,
+        "y": -1.55
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "拾う人足",
+        "character": "がっしり",
+        "pose": "腰を曲げて落とした物を拾う",
+        "x": 3,
+        "z": -0.8,
+        "yaw": 180
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-3.5, 1.8, 5],
+    "target": [1.3, -0.6, -4],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t46",
+   "name": "小さな水路の工事：架けかけの板橋の下で資材を据える（江戸）",
+   "folder": "江戸・日本橋/シーン/小さな水路の工事",
+   "note": "架けかけの板橋の手前で、2 人の人足が水路の底に腰を落として資材を両端から持つ。左の岸で親方が腕を組んで見る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "江戸・日本橋",
+    "name": "架けかけの板橋の下で資材を据える",
+    "base": {
+     "set": "小さな掘割の橋の普請",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, -5.5, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "板や荷を二人で両端から持つ",
+      "figures": [
+       {
+        "name": "人足 1",
+        "character": "がっしり",
+        "x": -0.6,
+        "y": -1.55
+       },
+       {
+        "name": "人足 2",
+        "character": "がっしり",
+        "x": 0.6,
+        "y": -1.55
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "親方",
+        "character": "大柄な男性",
+        "pose": "腕を組む",
+        "x": -3.2,
+        "z": -5,
+        "yaw": 90
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [3.4, 1.8, 1.5],
+    "target": [-0.7, -0.8, -6],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t47",
+   "name": "小さな水路の工事：水路の底で荷を抱えて運ぶ人足（蒸気）",
+   "folder": "スチームパンク/シーン/小さな水路の工事",
+   "note": "水を抜いた小さな水路の底を、人足が荷を両腕に抱えて運ぶ。右の岸では、もう 1 人がかがんで資材を拾う",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "水路の底で荷を抱えて運ぶ人足",
+    "base": {
+     "set": "小さな運河の歩道橋の工事",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "運ぶ人足",
+        "character": "がっしり",
+        "pose": "荷物を両腕いっぱいに抱える",
+        "x": 0,
+        "z": -3,
+        "y": -1.55
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "拾う人足",
+        "character": "がっしり",
+        "pose": "腰を曲げて落とした物を拾う",
+        "x": 3,
+        "z": -0.8,
+        "yaw": 180
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [-3.5, 1.8, 5],
+    "target": [1.3, -0.6, -4],
+    "fov": 60
+   }
+  },
+  {
+   "id": "kit-t48",
+   "name": "小さな水路の工事：架けかけの鉄の歩道橋の下で資材を据える（蒸気）",
+   "folder": "スチームパンク/シーン/小さな水路の工事",
+   "note": "架けかけの鉄の歩道橋の手前で、2 人の人足が水路の底に腰を落として資材を両端から持つ。左の岸で親方が腕を組んで見る",
+   "backdrop": {
+    "format": "pose-doll-backdrop-recipe",
+    "world": "スチームパンク",
+    "name": "架けかけの鉄の歩道橋の下で資材を据える",
+    "base": {
+     "set": "小さな運河の歩道橋の工事",
+     "seed": 1
+    },
+    "items": []
+   },
+   "people": [
+    {
+     "at": [0, -5.5, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "group": "板や荷を二人で両端から持つ",
+      "figures": [
+       {
+        "name": "人足 1",
+        "character": "がっしり",
+        "x": -0.6,
+        "y": -1.55
+       },
+       {
+        "name": "人足 2",
+        "character": "がっしり",
+        "x": 0.6,
+        "y": -1.55
+       }
+      ]
+     }
+    },
+    {
+     "at": [0, 0, 0],
+     "recipe": {
+      "format": "pose-doll-recipe",
+      "figures": [
+       {
+        "name": "親方",
+        "character": "大柄な男性",
+        "pose": "腕を組む",
+        "x": -3.2,
+        "z": -5,
+        "yaw": 90
+       }
+      ]
+     }
+    }
+   ],
+   "camera": {
+    "pos": [3.4, 1.8, 1.5],
+    "target": [-0.7, -0.8, -6],
+    "fov": 60
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+:root {
+  --bg: #f6f5f2; --card: #fff; --ink: #1b1b1b; --sub: #6b6b6b; --line: #dedbd4; --accent: #ff385c; --accent-ink: #fff;
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); }
+.top { position: sticky; top: 0; z-index: 5; background: rgba(246, 245, 242, 0.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); padding: 12px 16px 8px; }
+.title h1 { font-size: 20px; margin: 0; }
+.lead { margin: 2px 0 8px; color: var(--sub); font-size: 13px; }
+.kinds, .cats { display: flex; gap: 6px; flex-wrap: wrap; }
+.kinds { margin-bottom: 8px; }
+.kinds button, .cats button { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; color: var(--ink); }
+.kinds button[aria-pressed="true"], .cats button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.cats { max-height: 76px; overflow-y: auto; }
+.cats button { font-size: 12px; padding: 3px 10px; }
+.tools { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+#q { flex: 1 1 260px; max-width: 520px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; font-size: 15px; }
+.toggle { font-size: 13px; color: var(--sub); }
+main { padding: 12px 16px 96px; }
+.count { color: var(--sub); font-size: 13px; margin: 0 0 8px; }
+.grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.card { position: relative; background: var(--card); border: 2px solid transparent; border-radius: 10px; overflow: hidden; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+.card[aria-checked="true"] { border-color: var(--accent); }
+.card img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; }
+.card .noimg { width: 100%; aspect-ratio: 1; display: grid; place-items: center; color: var(--sub); font-size: 12px; background: #fff; }
+.card .name { font-size: 12.5px; padding: 6px 8px 8px; line-height: 1.35; }
+.card .badge { position: absolute; top: 6px; left: 6px; font-size: 10.5px; background: rgba(27,27,27,.72); color: #fff; border-radius: 4px; padding: 1px 5px; }
+.card .check { position: absolute; top: 6px; right: 6px; width: 22px; height: 22px; border-radius: 50%; border: 2px solid #fff; background: rgba(0,0,0,.25); }
+.card[aria-checked="true"] .check { background: var(--accent); }
+.card[aria-checked="true"] .check::after { content: "✓"; color: #fff; font-size: 13px; display: grid; place-items: center; height: 100%; }
+.card .info { position: absolute; top: 4px; right: 34px; border: 0; background: rgba(255,255,255,.9); border-radius: 50%; width: 26px; height: 26px; cursor: pointer; font-size: 14px; }
+.more { text-align: center; }
+.more button, .bar button { border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; }
+.bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; display: flex; gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap; padding: 10px 16px; background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -2px 8px rgba(0,0,0,.06); }
+.bar .primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+dialog { border: 0; border-radius: 12px; padding: 16px; max-width: min(560px, 94vw); width: 100%; }
+dialog::backdrop { background: rgba(0,0,0,.45); }
+dialog .close { position: absolute; top: 6px; right: 8px; }
+dialog .close button { border: 0; background: none; font-size: 22px; cursor: pointer; }
+#detailBody img { width: 100%; max-width: 420px; display: block; margin: 0 auto 8px; background: #fff; }
+#detailBody h2 { font-size: 17px; margin: 4px 0; }
+#detailBody p { margin: 4px 0; font-size: 13.5px; color: var(--sub); }
+#detailBody .row { display: flex; gap: 8px; margin-top: 10px; }
+#detailBody .row button { border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+.foot { padding: 0 16px 90px; color: var(--sub); font-size: 12.5px; }
+@media (max-width: 520px) { .grid { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); } .title h1 { font-size: 17px; } }
+[hidden] { display: none !important; }

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suikasha 3D 素材集</title>
+<meta name="description" content="漫画のネーム用の 3D デッサン人形のポーズ・組みポーズ・手の形・背景のパーツの素材集。サムネイルから選んでダウンロードできます（CC BY 4.0）。">
+<link rel="stylesheet" href="site.css?v=2">
+</head>
+<body>
+<header class="top">
+  <div class="title">
+    <h1>Suikasha 3D 素材集</h1>
+    <p class="lead">漫画のネーム用の 3D デッサン人形の素材です。サムネイルを押して選び、まとめてダウンロードできます。</p>
+  </div>
+  <nav class="kinds" id="kinds" aria-label="素材の種類"></nav>
+  <div class="tools">
+    <input type="search" id="q" placeholder="名前や説明で探す（例: 座る・ぶら下がる・橋）" aria-label="名前や説明で探す">
+    <label class="toggle"><input type="checkbox" id="hideStudio"> Studio に入っているものを隠す</label>
+  </div>
+  <div class="cats" id="cats" role="group" aria-label="分類"></div>
+</header>
+
+<main>
+  <p class="count" id="count" aria-live="polite"></p>
+  <ul class="grid" id="grid"></ul>
+  <p class="more"><button type="button" id="more" hidden>もっと見る</button></p>
+</main>
+
+<div class="bar" id="bar" hidden>
+  <span id="picked"></span>
+  <button type="button" id="useStudio" class="primary" hidden>Studio で使う</button>
+  <button type="button" id="download" class="primary">ダウンロード</button>
+  <button type="button" id="clear">選ぶのをやめる</button>
+</div>
+
+<dialog id="detail">
+  <form method="dialog" class="close"><button aria-label="閉じる">×</button></form>
+  <div id="detailBody"></div>
+</dialog>
+
+<footer class="foot">
+  <p>ダウンロードしたファイルは、Suikasha Studio のポーズ人形の「素材を読み込む」（または各欄の「読み込む」）で入れられます。
+     Studio の「素材集サイトで探す」から開いたときは「Studio で使う」で直接入ります。</p>
+  <p>素材のデータとサムネイルは <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="license">CC BY 4.0</a>（表示: Suikasha）。
+     データの形は <a href="https://github.com/k-hana/suikasha-3d-assets">GitHub のレポジトリ</a> の README に書いてあります。</p>
+</footer>
+<script type="module" src="site.js?v=2"></script>
+</body>
+</html>
